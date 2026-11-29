@@ -1,6 +1,18 @@
 {
-  "updated": "2026-11-29T17:36:41.389175+00:00",
+  "updated": "2026-11-29T23:54:30.969529+00:00",
   "projects": [
+    {
+      "name": "historico-de-precos",
+      "description": "Histórico de preço de produtos da Amazon e do Mercado Livre: cole o link e veja o gráfico",
+      "url": "https://github.com/matheusmerlim1/historico-de-precos",
+      "homepage": "https://matheusmerlim1.github.io/historico-de-precos/",
+      "has_pages": true,
+      "archived": false,
+      "language": "JavaScript",
+      "topics": [],
+      "updated_at": "2026-11-15T03:38:46Z",
+      "pushed_at": "2026-11-29T18:00:51Z"
+    },
     {
       "name": "transpetro-enfase-25",
       "description": "Banco de 374 questoes ineditas no padrao Cesgranrio para a Enfase 25 (Engenharia Mecanica) do concurso Transpetro 2026 - modo estudo, simulado e formulario",
@@ -24,18 +36,6 @@
       "topics": [],
       "updated_at": "2026-11-17T11:46:08Z",
       "pushed_at": "2026-11-29T14:43:39Z"
-    },
-    {
-      "name": "historico-de-precos",
-      "description": "Histórico de preço de produtos da Amazon e do Mercado Livre: cole o link e veja o gráfico",
-      "url": "https://github.com/matheusmerlim1/historico-de-precos",
-      "homepage": "https://matheusmerlim1.github.io/historico-de-precos/",
-      "has_pages": true,
-      "archived": false,
-      "language": "JavaScript",
-      "topics": [],
-      "updated_at": "2026-11-15T03:38:46Z",
-      "pushed_at": "2026-11-28T17:40:52Z"
     },
     {
       "name": "perfilario-metalico",
