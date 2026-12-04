@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T15:50:16.554765+00:00",
+  "updated": "2026-12-04T23:05:17.291083+00:00",
   "projects": [
     {
       "name": "Referencias-normativas",
@@ -11,7 +11,19 @@
       "language": "Python",
       "topics": [],
       "updated_at": "2026-11-10T21:49:36Z",
-      "pushed_at": "2026-12-04T10:11:20Z"
+      "pushed_at": "2026-12-04T22:56:35Z"
+    },
+    {
+      "name": "Verificador-de-texto-IA",
+      "description": "Site para verificar o percentual de texto IA em um artigo",
+      "url": "https://github.com/matheusmerlim1/Verificador-de-texto-IA",
+      "homepage": "",
+      "has_pages": true,
+      "archived": false,
+      "language": "JavaScript",
+      "topics": [],
+      "updated_at": "2026-10-31T15:38:08Z",
+      "pushed_at": "2026-12-04T20:36:32Z"
     },
     {
       "name": "historico-de-precos",
@@ -23,7 +35,7 @@
       "language": "JavaScript",
       "topics": [],
       "updated_at": "2026-11-15T03:38:46Z",
-      "pushed_at": "2026-12-03T11:47:13Z"
+      "pushed_at": "2026-12-04T18:09:44Z"
     },
     {
       "name": "analise-financeira",
@@ -291,18 +303,6 @@
       "topics": [],
       "updated_at": "2026-10-31T15:38:11Z",
       "pushed_at": "2026-10-31T15:38:07Z"
-    },
-    {
-      "name": "Verificador-de-texto-IA",
-      "description": "Site para verificar o percentual de texto IA em um artigo",
-      "url": "https://github.com/matheusmerlim1/Verificador-de-texto-IA",
-      "homepage": "",
-      "has_pages": true,
-      "archived": false,
-      "language": "JavaScript",
-      "topics": [],
-      "updated_at": "2026-10-31T15:38:08Z",
-      "pushed_at": "2026-10-31T15:38:04Z"
     },
     {
       "name": "guia-projeto-integrador",
