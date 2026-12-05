@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-05T04:13:01.493657+00:00",
+  "updated": "2026-12-05T22:14:13.354146+00:00",
   "projects": [
+    {
+      "name": "historico-de-precos",
+      "description": "Histórico de preço de produtos da Amazon e do Mercado Livre: cole o link e veja o gráfico",
+      "url": "https://github.com/matheusmerlim1/historico-de-precos",
+      "homepage": "https://matheusmerlim1.github.io/historico-de-precos/",
+      "has_pages": true,
+      "archived": false,
+      "language": "JavaScript",
+      "topics": [],
+      "updated_at": "2026-11-15T03:38:46Z",
+      "pushed_at": "2026-12-05T18:10:09Z"
+    },
     {
       "name": "Referencias-normativas",
       "description": "Projeto destinado a tirar dúvidas sobre normas de engenharia",
@@ -24,18 +36,6 @@
       "topics": [],
       "updated_at": "2026-10-31T15:38:08Z",
       "pushed_at": "2026-12-04T20:36:32Z"
-    },
-    {
-      "name": "historico-de-precos",
-      "description": "Histórico de preço de produtos da Amazon e do Mercado Livre: cole o link e veja o gráfico",
-      "url": "https://github.com/matheusmerlim1/historico-de-precos",
-      "homepage": "https://matheusmerlim1.github.io/historico-de-precos/",
-      "has_pages": true,
-      "archived": false,
-      "language": "JavaScript",
-      "topics": [],
-      "updated_at": "2026-11-15T03:38:46Z",
-      "pushed_at": "2026-12-04T18:09:44Z"
     },
     {
       "name": "analise-financeira",
