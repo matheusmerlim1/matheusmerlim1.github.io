@@ -1,6 +1,42 @@
 {
-  "updated": "2026-12-09T02:25:05.989727+00:00",
+  "updated": "2026-12-09T16:18:04.518338+00:00",
   "projects": [
+    {
+      "name": "OpenFriM",
+      "description": "",
+      "url": "https://github.com/matheusmerlim1/OpenFriM",
+      "homepage": "",
+      "has_pages": false,
+      "archived": false,
+      "language": "Python",
+      "topics": [],
+      "updated_at": "2026-12-09T12:26:36Z",
+      "pushed_at": "2026-12-09T16:16:28Z"
+    },
+    {
+      "name": "lista-corte-web",
+      "description": "Consolidador de lista de material com otimizacao de corte de chapas e barras — roda inteiro no navegador, sem servidor",
+      "url": "https://github.com/matheusmerlim1/lista-corte-web",
+      "homepage": "",
+      "has_pages": true,
+      "archived": false,
+      "language": "JavaScript",
+      "topics": [],
+      "updated_at": "2026-10-31T15:38:48Z",
+      "pushed_at": "2026-12-09T15:19:25Z"
+    },
+    {
+      "name": "Referencias-normativas",
+      "description": "Projeto destinado a tirar dúvidas sobre normas de engenharia",
+      "url": "https://github.com/matheusmerlim1/Referencias-normativas",
+      "homepage": "",
+      "has_pages": true,
+      "archived": false,
+      "language": "Python",
+      "topics": [],
+      "updated_at": "2026-11-10T21:49:36Z",
+      "pushed_at": "2026-12-09T12:45:26Z"
+    },
     {
       "name": "historico-de-precos",
       "description": "Histórico de preço de produtos da Amazon e do Mercado Livre: cole o link e veja o gráfico",
@@ -24,18 +60,6 @@
       "topics": [],
       "updated_at": "2026-09-06T11:05:46Z",
       "pushed_at": "2026-12-08T18:19:01Z"
-    },
-    {
-      "name": "Referencias-normativas",
-      "description": "Projeto destinado a tirar dúvidas sobre normas de engenharia",
-      "url": "https://github.com/matheusmerlim1/Referencias-normativas",
-      "homepage": "",
-      "has_pages": true,
-      "archived": false,
-      "language": "Python",
-      "topics": [],
-      "updated_at": "2026-11-10T21:49:36Z",
-      "pushed_at": "2026-12-08T16:03:38Z"
     },
     {
       "name": "Verificador-de-texto-IA",
@@ -186,18 +210,6 @@
       "topics": [],
       "updated_at": "2026-10-31T15:38:52Z",
       "pushed_at": "2026-10-31T15:38:48Z"
-    },
-    {
-      "name": "lista-corte-web",
-      "description": "Consolidador de lista de material com otimizacao de corte de chapas e barras — roda inteiro no navegador, sem servidor",
-      "url": "https://github.com/matheusmerlim1/lista-corte-web",
-      "homepage": "",
-      "has_pages": true,
-      "archived": false,
-      "language": "JavaScript",
-      "topics": [],
-      "updated_at": "2026-10-31T15:38:48Z",
-      "pushed_at": "2026-10-31T15:38:45Z"
     },
     {
       "name": "SMathFtoolBridge",
