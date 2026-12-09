@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-08T16:28:14.595396+00:00",
+  "updated": "2026-12-09T02:25:05.989727+00:00",
   "projects": [
     {
-      "name": "Referencias-normativas",
-      "description": "Projeto destinado a tirar dúvidas sobre normas de engenharia",
-      "url": "https://github.com/matheusmerlim1/Referencias-normativas",
-      "homepage": "",
+      "name": "historico-de-precos",
+      "description": "Histórico de preço de produtos da Amazon e do Mercado Livre: cole o link e veja o gráfico",
+      "url": "https://github.com/matheusmerlim1/historico-de-precos",
+      "homepage": "https://matheusmerlim1.github.io/historico-de-precos/",
       "has_pages": true,
       "archived": false,
-      "language": "Python",
+      "language": "JavaScript",
       "topics": [],
-      "updated_at": "2026-11-10T21:49:36Z",
-      "pushed_at": "2026-12-08T16:03:38Z"
+      "updated_at": "2026-11-15T03:38:46Z",
+      "pushed_at": "2026-12-08T21:29:08Z"
     },
     {
       "name": "transpetro-enfase-25",
@@ -23,19 +23,19 @@
       "language": "HTML",
       "topics": [],
       "updated_at": "2026-09-06T11:05:46Z",
-      "pushed_at": "2026-12-08T10:34:08Z"
+      "pushed_at": "2026-12-08T18:19:01Z"
     },
     {
-      "name": "historico-de-precos",
-      "description": "Histórico de preço de produtos da Amazon e do Mercado Livre: cole o link e veja o gráfico",
-      "url": "https://github.com/matheusmerlim1/historico-de-precos",
-      "homepage": "https://matheusmerlim1.github.io/historico-de-precos/",
+      "name": "Referencias-normativas",
+      "description": "Projeto destinado a tirar dúvidas sobre normas de engenharia",
+      "url": "https://github.com/matheusmerlim1/Referencias-normativas",
+      "homepage": "",
       "has_pages": true,
       "archived": false,
-      "language": "JavaScript",
+      "language": "Python",
       "topics": [],
-      "updated_at": "2026-11-15T03:38:46Z",
-      "pushed_at": "2026-12-07T23:01:59Z"
+      "updated_at": "2026-11-10T21:49:36Z",
+      "pushed_at": "2026-12-08T16:03:38Z"
     },
     {
       "name": "Verificador-de-texto-IA",
