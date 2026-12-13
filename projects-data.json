@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-12T07:33:01.646554+00:00",
+  "updated": "2026-12-13T12:58:10.624756+00:00",
   "projects": [
+    {
+      "name": "herois-do-peteleco",
+      "description": "Jogo de celular: discos de heróis contra discos de monstros, no peteleco",
+      "url": "https://github.com/matheusmerlim1/herois-do-peteleco",
+      "homepage": "https://matheusmerlim1.github.io/herois-do-peteleco/",
+      "has_pages": true,
+      "archived": false,
+      "language": "JavaScript",
+      "topics": [],
+      "updated_at": "2026-12-13T10:50:02Z",
+      "pushed_at": "2026-12-13T11:23:49Z"
+    },
     {
       "name": "historico-de-precos",
       "description": "Histórico de preço de produtos da Amazon e do Mercado Livre: cole o link e veja o gráfico",
@@ -11,7 +23,7 @@
       "language": "JavaScript",
       "topics": [],
       "updated_at": "2026-11-15T03:38:46Z",
-      "pushed_at": "2026-12-12T02:37:08Z"
+      "pushed_at": "2026-12-13T01:19:19Z"
     },
     {
       "name": "OpenFriM",
