@@ -1,6 +1,42 @@
 {
-  "updated": "2026-12-14T04:18:40.332632+00:00",
+  "updated": "2026-12-14T22:13:06.507574+00:00",
   "projects": [
+    {
+      "name": "OpenFriM",
+      "description": "",
+      "url": "https://github.com/matheusmerlim1/OpenFriM",
+      "homepage": "https://matheusmerlim1.github.io/OpenFriM/",
+      "has_pages": true,
+      "archived": false,
+      "language": "Python",
+      "topics": [],
+      "updated_at": "2026-12-13T17:04:14Z",
+      "pushed_at": "2026-12-14T20:43:20Z"
+    },
+    {
+      "name": "PipeRFriM",
+      "description": "",
+      "url": "https://github.com/matheusmerlim1/PipeRFriM",
+      "homepage": "",
+      "has_pages": false,
+      "archived": false,
+      "language": "Python",
+      "topics": [],
+      "updated_at": "2026-12-14T17:51:08Z",
+      "pushed_at": "2026-12-14T20:24:12Z"
+    },
+    {
+      "name": "Referencias-normativas",
+      "description": "Projeto destinado a tirar dúvidas sobre normas de engenharia",
+      "url": "https://github.com/matheusmerlim1/Referencias-normativas",
+      "homepage": "",
+      "has_pages": true,
+      "archived": false,
+      "language": "Python",
+      "topics": [],
+      "updated_at": "2026-11-10T21:49:36Z",
+      "pushed_at": "2026-12-14T13:25:22Z"
+    },
     {
       "name": "historico-de-precos",
       "description": "Histórico de preço de produtos da Amazon e do Mercado Livre: cole o link e veja o gráfico",
@@ -26,18 +62,6 @@
       "pushed_at": "2026-12-14T00:48:01Z"
     },
     {
-      "name": "OpenFriM",
-      "description": "",
-      "url": "https://github.com/matheusmerlim1/OpenFriM",
-      "homepage": "https://matheusmerlim1.github.io/OpenFriM/",
-      "has_pages": true,
-      "archived": false,
-      "language": "Python",
-      "topics": [],
-      "updated_at": "2026-12-13T17:04:14Z",
-      "pushed_at": "2026-12-14T00:31:34Z"
-    },
-    {
       "name": "lista-corte-web",
       "description": "Consolidador de lista de material com otimizacao de corte de chapas e barras — roda inteiro no navegador, sem servidor",
       "url": "https://github.com/matheusmerlim1/lista-corte-web",
@@ -48,18 +72,6 @@
       "topics": [],
       "updated_at": "2026-10-31T15:38:48Z",
       "pushed_at": "2026-12-09T15:19:25Z"
-    },
-    {
-      "name": "Referencias-normativas",
-      "description": "Projeto destinado a tirar dúvidas sobre normas de engenharia",
-      "url": "https://github.com/matheusmerlim1/Referencias-normativas",
-      "homepage": "",
-      "has_pages": true,
-      "archived": false,
-      "language": "Python",
-      "topics": [],
-      "updated_at": "2026-11-10T21:49:36Z",
-      "pushed_at": "2026-12-09T12:45:26Z"
     },
     {
       "name": "transpetro-enfase-25",
