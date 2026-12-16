@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-15T16:36:34.585642+00:00",
+  "updated": "2026-12-16T07:56:21.075338+00:00",
   "projects": [
     {
-      "name": "PipeRFriM",
-      "description": "",
-      "url": "https://github.com/matheusmerlim1/PipeRFriM",
-      "homepage": "",
-      "has_pages": false,
+      "name": "historico-de-precos",
+      "description": "Histórico de preço de produtos da Amazon e do Mercado Livre: cole o link e veja o gráfico",
+      "url": "https://github.com/matheusmerlim1/historico-de-precos",
+      "homepage": "https://matheusmerlim1.github.io/historico-de-precos/",
+      "has_pages": true,
       "archived": false,
-      "language": "Python",
+      "language": "JavaScript",
       "topics": [],
-      "updated_at": "2026-12-14T17:51:08Z",
-      "pushed_at": "2026-12-15T16:21:32Z"
+      "updated_at": "2026-11-15T03:38:46Z",
+      "pushed_at": "2026-12-16T04:26:40Z"
     },
     {
       "name": "OpenFriM",
@@ -23,7 +23,19 @@
       "language": "Python",
       "topics": [],
       "updated_at": "2026-12-13T17:04:14Z",
-      "pushed_at": "2026-12-15T15:48:37Z"
+      "pushed_at": "2026-12-16T01:04:24Z"
+    },
+    {
+      "name": "PipeRFriM",
+      "description": "",
+      "url": "https://github.com/matheusmerlim1/PipeRFriM",
+      "homepage": "",
+      "has_pages": false,
+      "archived": false,
+      "language": "Python",
+      "topics": [],
+      "updated_at": "2026-12-14T17:51:08Z",
+      "pushed_at": "2026-12-16T00:23:57Z"
     },
     {
       "name": "Referencias-normativas",
@@ -36,18 +48,6 @@
       "topics": [],
       "updated_at": "2026-11-10T21:49:36Z",
       "pushed_at": "2026-12-15T13:22:18Z"
-    },
-    {
-      "name": "historico-de-precos",
-      "description": "Histórico de preço de produtos da Amazon e do Mercado Livre: cole o link e veja o gráfico",
-      "url": "https://github.com/matheusmerlim1/historico-de-precos",
-      "homepage": "https://matheusmerlim1.github.io/historico-de-precos/",
-      "has_pages": true,
-      "archived": false,
-      "language": "JavaScript",
-      "topics": [],
-      "updated_at": "2026-11-15T03:38:46Z",
-      "pushed_at": "2026-12-15T06:50:23Z"
     },
     {
       "name": "herois-do-peteleco",
