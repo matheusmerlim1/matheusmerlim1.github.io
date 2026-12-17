@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T18:47:59.728090+00:00",
+  "updated": "2026-12-17T00:50:03.923724+00:00",
   "projects": [
     {
       "name": "OpenFriM",
@@ -11,7 +11,19 @@
       "language": "Python",
       "topics": [],
       "updated_at": "2026-12-13T17:04:14Z",
-      "pushed_at": "2026-12-16T17:06:35Z"
+      "pushed_at": "2026-12-16T21:58:27Z"
+    },
+    {
+      "name": "historico-de-precos",
+      "description": "Histórico de preço de produtos da Amazon e do Mercado Livre: cole o link e veja o gráfico",
+      "url": "https://github.com/matheusmerlim1/historico-de-precos",
+      "homepage": "https://matheusmerlim1.github.io/historico-de-precos/",
+      "has_pages": true,
+      "archived": false,
+      "language": "JavaScript",
+      "topics": [],
+      "updated_at": "2026-11-15T03:38:46Z",
+      "pushed_at": "2026-12-16T19:32:58Z"
     },
     {
       "name": "herois-do-peteleco",
@@ -36,18 +48,6 @@
       "topics": [],
       "updated_at": "2026-12-14T17:51:08Z",
       "pushed_at": "2026-12-16T14:01:38Z"
-    },
-    {
-      "name": "historico-de-precos",
-      "description": "Histórico de preço de produtos da Amazon e do Mercado Livre: cole o link e veja o gráfico",
-      "url": "https://github.com/matheusmerlim1/historico-de-precos",
-      "homepage": "https://matheusmerlim1.github.io/historico-de-precos/",
-      "has_pages": true,
-      "archived": false,
-      "language": "JavaScript",
-      "topics": [],
-      "updated_at": "2026-11-15T03:38:46Z",
-      "pushed_at": "2026-12-16T04:26:40Z"
     },
     {
       "name": "Referencias-normativas",
