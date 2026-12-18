@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T14:50:52.756066+00:00",
+  "updated": "2026-12-18T19:37:17.602152+00:00",
   "projects": [
     {
       "name": "OpenFriM",
@@ -11,7 +11,19 @@
       "language": "Python",
       "topics": [],
       "updated_at": "2026-12-13T17:04:14Z",
-      "pushed_at": "2026-12-18T14:28:16Z"
+      "pushed_at": "2026-12-18T18:21:06Z"
+    },
+    {
+      "name": "Referencias-normativas",
+      "description": "Projeto destinado a tirar dúvidas sobre normas de engenharia",
+      "url": "https://github.com/matheusmerlim1/Referencias-normativas",
+      "homepage": "",
+      "has_pages": true,
+      "archived": false,
+      "language": "Python",
+      "topics": [],
+      "updated_at": "2026-11-10T21:49:36Z",
+      "pushed_at": "2026-12-18T18:14:37Z"
     },
     {
       "name": "historico-de-precos",
@@ -23,7 +35,7 @@
       "language": "JavaScript",
       "topics": [],
       "updated_at": "2026-11-15T03:38:46Z",
-      "pushed_at": "2026-12-17T15:54:48Z"
+      "pushed_at": "2026-12-18T15:52:02Z"
     },
     {
       "name": "herois-do-peteleco",
@@ -48,18 +60,6 @@
       "topics": [],
       "updated_at": "2026-12-14T17:51:08Z",
       "pushed_at": "2026-12-16T14:01:38Z"
-    },
-    {
-      "name": "Referencias-normativas",
-      "description": "Projeto destinado a tirar dúvidas sobre normas de engenharia",
-      "url": "https://github.com/matheusmerlim1/Referencias-normativas",
-      "homepage": "",
-      "has_pages": true,
-      "archived": false,
-      "language": "Python",
-      "topics": [],
-      "updated_at": "2026-11-10T21:49:36Z",
-      "pushed_at": "2026-12-15T13:22:18Z"
     },
     {
       "name": "lista-corte-web",
