@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T19:37:17.602152+00:00",
+  "updated": "2026-12-18T23:29:31.016651+00:00",
   "projects": [
     {
       "name": "OpenFriM",
@@ -11,7 +11,7 @@
       "language": "Python",
       "topics": [],
       "updated_at": "2026-12-13T17:04:14Z",
-      "pushed_at": "2026-12-18T18:21:06Z"
+      "pushed_at": "2026-12-18T20:01:49Z"
     },
     {
       "name": "Referencias-normativas",
