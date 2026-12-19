@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T23:29:31.016651+00:00",
+  "updated": "2026-12-19T04:47:08.649347+00:00",
   "projects": [
     {
       "name": "OpenFriM",
@@ -11,7 +11,19 @@
       "language": "Python",
       "topics": [],
       "updated_at": "2026-12-13T17:04:14Z",
-      "pushed_at": "2026-12-18T20:01:49Z"
+      "pushed_at": "2026-12-19T01:53:25Z"
+    },
+    {
+      "name": "herois-do-peteleco",
+      "description": "Jogo de celular: discos de heróis contra discos de monstros, no peteleco",
+      "url": "https://github.com/matheusmerlim1/herois-do-peteleco",
+      "homepage": "https://matheusmerlim1.github.io/herois-do-peteleco/",
+      "has_pages": true,
+      "archived": false,
+      "language": "JavaScript",
+      "topics": [],
+      "updated_at": "2026-12-13T10:50:02Z",
+      "pushed_at": "2026-12-19T01:31:44Z"
     },
     {
       "name": "Referencias-normativas",
@@ -36,18 +48,6 @@
       "topics": [],
       "updated_at": "2026-11-15T03:38:46Z",
       "pushed_at": "2026-12-18T15:52:02Z"
-    },
-    {
-      "name": "herois-do-peteleco",
-      "description": "Jogo de celular: discos de heróis contra discos de monstros, no peteleco",
-      "url": "https://github.com/matheusmerlim1/herois-do-peteleco",
-      "homepage": "https://matheusmerlim1.github.io/herois-do-peteleco/",
-      "has_pages": true,
-      "archived": false,
-      "language": "JavaScript",
-      "topics": [],
-      "updated_at": "2026-12-13T10:50:02Z",
-      "pushed_at": "2026-12-16T15:53:18Z"
     },
     {
       "name": "PipeRFriM",
