@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-19T15:45:55.035192+00:00",
+  "updated": "2026-12-20T07:50:39.658110+00:00",
   "projects": [
+    {
+      "name": "vao-carga",
+      "description": "Seleciona o perfil W/HP Gerdau mais leve para um vao e um carregamento informados - calculo por Estados Limites (NBR 8800:2008), memorial de calculo e diagramas.",
+      "url": "https://github.com/matheusmerlim1/vao-carga",
+      "homepage": "",
+      "has_pages": true,
+      "archived": false,
+      "language": "JavaScript",
+      "topics": [],
+      "updated_at": "2026-10-31T15:38:52Z",
+      "pushed_at": "2026-12-20T02:06:54Z"
+    },
     {
       "name": "historico-de-precos",
       "description": "Histórico de preço de produtos da Amazon e do Mercado Livre: cole o link e veja o gráfico",
@@ -24,18 +36,6 @@
       "topics": [],
       "updated_at": "2026-12-13T17:04:14Z",
       "pushed_at": "2026-12-19T14:09:33Z"
-    },
-    {
-      "name": "vao-carga",
-      "description": "Seleciona o perfil W/HP Gerdau mais leve para um vao e um carregamento informados - calculo por Estados Limites (NBR 8800:2008), memorial de calculo e diagramas.",
-      "url": "https://github.com/matheusmerlim1/vao-carga",
-      "homepage": "",
-      "has_pages": true,
-      "archived": false,
-      "language": "JavaScript",
-      "topics": [],
-      "updated_at": "2026-10-31T15:38:52Z",
-      "pushed_at": "2026-12-19T13:25:23Z"
     },
     {
       "name": "herois-do-peteleco",
