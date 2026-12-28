@@ -1,6 +1,27 @@
 {
-  "updated": "2026-12-27T20:30:00.224854+00:00",
+  "updated": "2026-12-28T18:50:49.067118+00:00",
   "projects": [
+    {
+      "name": "editor-pdf",
+      "description": "Editor de PDF: abre um PDF, identifica o texto, permite edita-lo e salva de volta. Roda no navegador ou como programa de mesa em Python.",
+      "url": "https://github.com/matheusmerlim1/editor-pdf",
+      "homepage": "https://matheusmerlim1.github.io/editor-pdf/",
+      "has_pages": true,
+      "archived": false,
+      "language": "Python",
+      "topics": [
+        "javascript",
+        "pdf",
+        "pdf-editor",
+        "pdf-lib",
+        "pdfjs",
+        "pymupdf",
+        "python",
+        "tkinter"
+      ],
+      "updated_at": "2026-10-31T15:38:41Z",
+      "pushed_at": "2026-12-28T12:01:47Z"
+    },
     {
       "name": "OpenFriM",
       "description": "",
@@ -11,7 +32,7 @@
       "language": "Python",
       "topics": [],
       "updated_at": "2026-12-13T17:04:14Z",
-      "pushed_at": "2026-12-27T19:05:24Z"
+      "pushed_at": "2026-12-28T09:50:16Z"
     },
     {
       "name": "historico-de-precos",
@@ -246,27 +267,6 @@
       "topics": [],
       "updated_at": "2026-10-31T15:38:45Z",
       "pushed_at": "2026-10-31T15:38:41Z"
-    },
-    {
-      "name": "editor-pdf",
-      "description": "Editor de PDF: abre um PDF, identifica o texto, permite edita-lo e salva de volta. Roda no navegador ou como programa de mesa em Python.",
-      "url": "https://github.com/matheusmerlim1/editor-pdf",
-      "homepage": "https://matheusmerlim1.github.io/editor-pdf/",
-      "has_pages": true,
-      "archived": false,
-      "language": "Python",
-      "topics": [
-        "javascript",
-        "pdf",
-        "pdf-editor",
-        "pdf-lib",
-        "pdfjs",
-        "pymupdf",
-        "python",
-        "tkinter"
-      ],
-      "updated_at": "2026-10-31T15:38:41Z",
-      "pushed_at": "2026-10-31T15:38:38Z"
     },
     {
       "name": "backup",
