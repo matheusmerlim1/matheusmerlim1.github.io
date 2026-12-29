@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T02:16:30.011322+00:00",
+  "updated": "2026-12-29T18:41:17.883869+00:00",
   "projects": [
     {
       "name": "historico-de-precos",
@@ -11,7 +11,31 @@
       "language": "JavaScript",
       "topics": [],
       "updated_at": "2026-11-15T03:38:46Z",
-      "pushed_at": "2026-12-28T20:10:56Z"
+      "pushed_at": "2026-12-29T17:25:06Z"
+    },
+    {
+      "name": "ludoteca-boardgames",
+      "description": "App Android para mapear a coleção de jogos de tabuleiro: partidas, horas de mesa e custo por partida, por hora e por mês. Flutter + SQLite local.",
+      "url": "https://github.com/matheusmerlim1/ludoteca-boardgames",
+      "homepage": "https://matheusmerlim1.github.io/ludoteca-boardgames/",
+      "has_pages": true,
+      "archived": false,
+      "language": "Dart",
+      "topics": [],
+      "updated_at": "2026-12-29T15:08:56Z",
+      "pushed_at": "2026-12-29T15:46:15Z"
+    },
+    {
+      "name": "OpenFriM",
+      "description": "",
+      "url": "https://github.com/matheusmerlim1/OpenFriM",
+      "homepage": "https://matheusmerlim1.github.io/OpenFriM/",
+      "has_pages": true,
+      "archived": false,
+      "language": "Python",
+      "topics": [],
+      "updated_at": "2026-12-13T17:04:14Z",
+      "pushed_at": "2026-12-29T11:35:39Z"
     },
     {
       "name": "editor-pdf",
@@ -33,18 +57,6 @@
       ],
       "updated_at": "2026-10-31T15:38:41Z",
       "pushed_at": "2026-12-28T12:01:47Z"
-    },
-    {
-      "name": "OpenFriM",
-      "description": "",
-      "url": "https://github.com/matheusmerlim1/OpenFriM",
-      "homepage": "https://matheusmerlim1.github.io/OpenFriM/",
-      "has_pages": true,
-      "archived": false,
-      "language": "Python",
-      "topics": [],
-      "updated_at": "2026-12-13T17:04:14Z",
-      "pushed_at": "2026-12-28T09:50:16Z"
     },
     {
       "name": "Referencias-normativas",
@@ -207,18 +219,6 @@
       "topics": [],
       "updated_at": "2026-11-11T16:25:36Z",
       "pushed_at": "2026-11-11T15:32:20Z"
-    },
-    {
-      "name": "ludoteca-boardgames",
-      "description": "App Android para mapear a coleção de jogos de tabuleiro: partidas, horas de mesa e custo por partida, por hora e por mês. Flutter + SQLite local.",
-      "url": "https://github.com/matheusmerlim1/ludoteca-boardgames",
-      "homepage": "",
-      "has_pages": false,
-      "archived": false,
-      "language": "Dart",
-      "topics": [],
-      "updated_at": "2026-11-11T15:00:39Z",
-      "pushed_at": "2026-11-11T14:03:47Z"
     },
     {
       "name": "engenharia-mecanica",
