@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-30T00:19:02.552231+00:00",
+  "updated": "2026-12-30T07:46:16.140669+00:00",
   "projects": [
+    {
+      "name": "OpenFriM",
+      "description": "",
+      "url": "https://github.com/matheusmerlim1/OpenFriM",
+      "homepage": "https://matheusmerlim1.github.io/OpenFriM/",
+      "has_pages": true,
+      "archived": false,
+      "language": "Python",
+      "topics": [],
+      "updated_at": "2026-12-13T17:04:14Z",
+      "pushed_at": "2026-12-30T04:41:05Z"
+    },
     {
       "name": "ludoteca-boardgames",
       "description": "App Android para mapear a coleção de jogos de tabuleiro: partidas, horas de mesa e custo por partida, por hora e por mês. Flutter + SQLite local.",
@@ -36,18 +48,6 @@
       "topics": [],
       "updated_at": "2026-11-15T03:38:46Z",
       "pushed_at": "2026-12-29T17:25:06Z"
-    },
-    {
-      "name": "OpenFriM",
-      "description": "",
-      "url": "https://github.com/matheusmerlim1/OpenFriM",
-      "homepage": "https://matheusmerlim1.github.io/OpenFriM/",
-      "has_pages": true,
-      "archived": false,
-      "language": "Python",
-      "topics": [],
-      "updated_at": "2026-12-13T17:04:14Z",
-      "pushed_at": "2026-12-29T11:35:39Z"
     },
     {
       "name": "editor-pdf",
