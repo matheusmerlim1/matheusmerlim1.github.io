@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-29T18:41:17.883869+00:00",
+  "updated": "2026-12-30T00:19:02.552231+00:00",
   "projects": [
+    {
+      "name": "ludoteca-boardgames",
+      "description": "App Android para mapear a coleção de jogos de tabuleiro: partidas, horas de mesa e custo por partida, por hora e por mês. Flutter + SQLite local.",
+      "url": "https://github.com/matheusmerlim1/ludoteca-boardgames",
+      "homepage": "https://matheusmerlim1.github.io/ludoteca-boardgames/",
+      "has_pages": true,
+      "archived": false,
+      "language": "Dart",
+      "topics": [],
+      "updated_at": "2026-12-29T15:08:56Z",
+      "pushed_at": "2026-12-29T22:03:19Z"
+    },
+    {
+      "name": "herois-do-peteleco",
+      "description": "Jogo de celular: discos de heróis contra discos de monstros, no peteleco",
+      "url": "https://github.com/matheusmerlim1/herois-do-peteleco",
+      "homepage": "https://matheusmerlim1.github.io/herois-do-peteleco/",
+      "has_pages": true,
+      "archived": false,
+      "language": "JavaScript",
+      "topics": [],
+      "updated_at": "2026-12-13T10:50:02Z",
+      "pushed_at": "2026-12-29T20:49:06Z"
+    },
     {
       "name": "historico-de-precos",
       "description": "Histórico de preço de produtos da Amazon e do Mercado Livre: cole o link e veja o gráfico",
@@ -12,18 +36,6 @@
       "topics": [],
       "updated_at": "2026-11-15T03:38:46Z",
       "pushed_at": "2026-12-29T17:25:06Z"
-    },
-    {
-      "name": "ludoteca-boardgames",
-      "description": "App Android para mapear a coleção de jogos de tabuleiro: partidas, horas de mesa e custo por partida, por hora e por mês. Flutter + SQLite local.",
-      "url": "https://github.com/matheusmerlim1/ludoteca-boardgames",
-      "homepage": "https://matheusmerlim1.github.io/ludoteca-boardgames/",
-      "has_pages": true,
-      "archived": false,
-      "language": "Dart",
-      "topics": [],
-      "updated_at": "2026-12-29T15:08:56Z",
-      "pushed_at": "2026-12-29T15:46:15Z"
     },
     {
       "name": "OpenFriM",
@@ -69,18 +81,6 @@
       "topics": [],
       "updated_at": "2026-11-10T21:49:36Z",
       "pushed_at": "2026-12-23T13:16:19Z"
-    },
-    {
-      "name": "herois-do-peteleco",
-      "description": "Jogo de celular: discos de heróis contra discos de monstros, no peteleco",
-      "url": "https://github.com/matheusmerlim1/herois-do-peteleco",
-      "homepage": "https://matheusmerlim1.github.io/herois-do-peteleco/",
-      "has_pages": true,
-      "archived": false,
-      "language": "JavaScript",
-      "topics": [],
-      "updated_at": "2026-12-13T10:50:02Z",
-      "pushed_at": "2026-12-21T10:18:14Z"
     },
     {
       "name": "vao-carga",
