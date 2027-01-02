@@ -1,17 +1,17 @@
 {
-  "updated": "2027-01-02T11:14:46.414755+00:00",
+  "updated": "2027-01-02T11:26:27.827104+00:00",
   "projects": [
     {
       "name": "cubo-magico",
-      "description": "Cubo mágico 3D de 2×2 a 7×7: embaralhe ou pinte as cores do seu cubo e veja a solução, rápida ou passo a passo",
+      "description": "Cubos mágicos 3D de 2×2 a 7×7, pirâmide, prisma, octaedro e megaminx: embaralhe ou pinte as cores do seu e veja a solução, rápida ou passo a passo",
       "url": "https://github.com/matheusmerlim1/cubo-magico",
       "homepage": "https://matheusmerlim1.github.io/cubo-magico/",
       "has_pages": true,
       "archived": false,
       "language": "JavaScript",
       "topics": [],
-      "updated_at": "2027-01-02T11:03:21Z",
-      "pushed_at": "2027-01-02T11:03:17Z"
+      "updated_at": "2027-01-02T11:26:10Z",
+      "pushed_at": "2027-01-02T11:26:09Z"
     },
     {
       "name": "ludoteca-boardgames",
